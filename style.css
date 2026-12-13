@@ -57,3 +57,9 @@
 
 /* AuriBio 2 — V1: short customer-focused service introduction */
 .service-intro{max-width:760px;color:var(--muted);margin:0 0 22px;line-height:1.55}
+
+/* AuriBio 2 — V2: allow the service headline and introduction to use the full content width. */
+@media (min-width: 721px) {
+  #services .expertise-title,
+  #services .service-intro { max-width: none; }
+}
